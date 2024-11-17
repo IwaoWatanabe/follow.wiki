@@ -8,6 +8,6 @@ Welcome to the follow wiki!
 
 オリジナルは Mavenでビルドしていますが、こちらは gradle を使ってビルドしています。
 JNLP経由でも利用できるように調整していきます。
-(オリジナルは sf.net で公開されていましたが、2024年現在はもうJNLPは利用できない状態になっています。)
+(オリジナルは [sf.net](https://sourceforge.net/projects/follow/) で公開されていましたが、2024年現在はもうJNLPは利用できない状態になっています。)
 
 
